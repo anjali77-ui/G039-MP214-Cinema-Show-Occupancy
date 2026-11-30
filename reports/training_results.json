@@ -1,0 +1,8 @@
+{
+    "experiment_name": "MP214-Cinema-Occupancy",
+    "best_run_id": "a436523897504d5293e8d029977126aa",
+    "registered_model_name": "MP214-Cinema-Occupancy",
+    "champion_version": 1,
+    "best_validation_mae": 5.136188335111728,
+    "data_sha256": "88ebfeae96c5b3ed5cb0af9cf8c0a4691478cb9b6855e4fe9bb96ba0ed60d008"
+}
