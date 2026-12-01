@@ -4,3 +4,6 @@ mlruns/
 .venv/
 venv/
 .env
+
+.pytest_cache/
+data/processed/
